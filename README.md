@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="36" /> Hi, I'm Ahmad Ibadurrahman
 
-**Web Developer** from **Depok, West Java, Indonesia** — building practical applications and learning something new with every project.
+**Web Developer** from **Purworejo, Central Java, Indonesia** — building practical applications and learning something new with every project.
 
 [![GitHub followers](https://img.shields.io/github/followers/ah-badrr?style=for-the-badge&logo=github&label=FOLLOWERS&color=181717)](https://github.com/ah-badrr)
 [![Profile views](https://komarev.com/ghpvc/?username=ah-badrr&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS)](https://github.com/ah-badrr)
